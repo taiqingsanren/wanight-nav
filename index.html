@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>个人导航 · wanight</title>
+  <link rel="icon" href="icons/moon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="scene.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <canvas aria-hidden="true"></canvas>
+  <header>
+    <h1><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17 2A14 14 0 1 0 30 20 14 14 0 0 1 17 2ZM25 2Q25 8 31 8Q25 8 25 14Q25 8 19 8Q25 8 25 2"/></svg>wanight <span>个人导航</span></h1>
+    <time></time>
+  </header>
+  <main>
+    <search>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" aria-label="搜索站点、关键词或标签" placeholder="搜索站点、关键词或标签" aria-keyshortcuts="/" autocomplete="off">
+      <kbd>/</kbd>
+      <button hidden aria-label="清空搜索">×</button>
+    </search>
+    <div role="status"></div>
+    <div id="groups"></div>
+    <div id="empty" hidden><h2>没有找到匹配的站点</h2><button>清空搜索，查看全部</button></div>
+    <noscript>请启用 JavaScript 查看站点。</noscript>
+  </main>
+</body>
+</html>
